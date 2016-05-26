@@ -1,4 +1,4 @@
-**CFPB team**
+**CFPB**
 
 Joshua Galicki, Deputy Assistant Director for Procurement
 (joshua.galick@cfpb.gov) 
