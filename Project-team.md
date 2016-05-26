@@ -1,7 +1,7 @@
 **CFPB**
 
 Joshua Galicki, Deputy Assistant Director for Procurement
-(joshua.galick@cfpb.gov) 
+(joshua.galicki@cfpb.gov) 
 
 David Gragan, Procurement Director
 (david.gragan@cfpb.gov)
