@@ -13,6 +13,5 @@ https://18f.slack.com/archives/cfpb-ep-partners
 Meeting notes (internal): 
 https://docs.google.com/document/d/1Y-v1bRjpUI7HdSWT-atObnNubGieWzMtqIr7nHrvzJ0/edit 
 
-Meeting notes (w/client):
-https://docs.google.com/document/d/1sIcaugVIXmvE3Q0xSt6lN_x03SRL7FKTSxgxstDGG1U/edit?pli=1
+Meeting notes (w/client): https://docs.google.com/document/d/1sIcaugVIXmvE3Q0xSt6lN_x03SRL7FKTSxgxstDGG1U/edit?pli=1
 
