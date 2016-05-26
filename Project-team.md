@@ -1,5 +1,3 @@
-Welcome to the cfpb-eprocurement wiki!
-
 **CFPB team**
 
 Joshua Galicki, Deputy Assistant Director for Procurement
@@ -13,3 +11,37 @@ Jerry Salinas, Contracting Officer
 
 Jacqueline Wilks, Acquisitions Specialist
 (jacqueline.wilks@cfpb.gov) 
+
+
+**18F**
+
+18F
+Shawn Allen, Front-end developer
+(shawn.allen@gsa.gov)
+
+Larry Bafundo, Engagement manager
+(laurence.bafundo@gsa.gov) 
+
+Adam Biagianti, Full-stack developer
+(adam.biagianti@gsa.gov) 
+
+Phoebe Espiritu, Service design lead
+(phoebe.espiritu@gsa.gov) 
+
+Randy Hart, 18F Acquisitions, project advisor 
+(randy.hart@gsa.gov)  
+
+Esther Kim, Procurement SME
+(esther.kim@gsa.gov) 
+
+Colin MacArthur, Research lead
+(colin.macarthur@gsa.gov)
+
+Kate Saul, Content designer
+(katherine.garklavs@gsa.gov)
+
+Andrew Suprenant, Product lead
+(andrew.suprenant@gsa.gov)
+
+Dave Zvenyach, 18F Acquisitions, project advisor
+(vladen.zvenyach@gsa.gov) 
