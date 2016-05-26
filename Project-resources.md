@@ -5,9 +5,9 @@ Google Drive folder:
 https://drive.google.com/drive/folders/0B_a71ksF1BfnNWJZekswRE54TWM
 
 Slack (18F internal):
-#cfpb-eprocurement
+https://18f.slack.com/archives/cfpb-eprocurement
 
 Slack (partners):
-#cfpb-ep-partners
+https://18f.slack.com/archives/cfpb-ep-partners
 
 
