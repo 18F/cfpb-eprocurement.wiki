@@ -15,3 +15,17 @@ https://docs.google.com/document/d/1Y-v1bRjpUI7HdSWT-atObnNubGieWzMtqIr7nHrvzJ0/
 
 Meeting notes (w/client): https://docs.google.com/document/d/1sIcaugVIXmvE3Q0xSt6lN_x03SRL7FKTSxgxstDGG1U/edit?pli=1
 
+There's a project Google Calendar with OOO information. Ask us to add you
+
+Andrew's GSA AnyConnect conference line:
+
+https://meet.gsa.gov/cfpb-eprocurement/
+
+Dial telephone number:
+US (Toll): 1-719-325-2013
+US (Toll Free): 1-866-928-2008
+
+Enter the following details when prompted:
+Participant Code: 788669
+Moderator Code: 7886691
+
