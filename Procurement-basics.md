@@ -1,4 +1,4 @@
-1102 are job series for contracting officers
+1102 -  job series for contracting officers
 
 FPDS - Federal Procurement Data System
 
