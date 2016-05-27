@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/E-procurement
+
 1102 -  job series for contracting officers
 
 FPDS - Federal Procurement Data System
