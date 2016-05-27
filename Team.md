@@ -1,5 +1,7 @@
 **CFPB**
 
+(note: Wednesdays are currently pretty busy w/CFPB team as all procurement staff tends to be in the office during that time and have several standing meetings)
+
 Joshua Galicki, Deputy Assistant Director for Procurement
 (joshua.galicki@cfpb.gov) 
 
