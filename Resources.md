@@ -17,6 +17,9 @@ Meeting notes (w/client): https://docs.google.com/document/d/1sIcaugVIXmvE3Q0xSt
 
 There's a project Google Calendar with OOO information - ask us to add you!
 
+Client repo (mostly for files):
+https://github.com/18F/cfpb-ep-partners
+
 Andrew's GSA AnyConnect conference line:
 
 https://meet.gsa.gov/cfpb-eprocurement/
