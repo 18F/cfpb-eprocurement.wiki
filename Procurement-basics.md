@@ -40,9 +40,5 @@ Prism Demo Request
 http://info.compusearch.com/prism-suite
 http://www.compusearch.com/company/clients
 
-2008 ERP-CWS Lessons Learned, as attached
-
-2016 Appian - Paperless Contracting, as attached
-
 List of GOTS Procurement Systems (FYI, GSA uses ITSS and EASI):
 https://www.fpds.gov/wiki/index.php/COTS/GOTS_Certification_List
