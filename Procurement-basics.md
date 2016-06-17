@@ -27,3 +27,22 @@ http://www.acquisition.gov/far/current/pdf/FAR.pdf
 
 OMB	Anti-defiency Act	Procurement	8	
 http://www.gpo.gov/fdsys/pkg/STATUTE-96/pdf/STATUTE-96-Pg877.pdf
+
+
+Procurement systems
+DOI-Oracle Contract Lifecycle Management
+https://www.doi.gov/ibc/services/finance/financial-systems/oracle-contract-mgmt
+
+CACI Comprizon Workflow
+http://www.caci.com/business/comprizon/
+
+Prism Demo Request
+http://info.compusearch.com/prism-suite
+http://www.compusearch.com/company/clients
+
+2008 ERP-CWS Lessons Learned, as attached
+
+2016 Appian - Paperless Contracting, as attached
+
+List of GOTS Procurement Systems (FYI, GSA uses ITSS and EASI):
+https://www.fpds.gov/wiki/index.php/COTS/GOTS_Certification_List
