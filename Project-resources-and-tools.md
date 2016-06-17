@@ -23,6 +23,15 @@ https://github.com/18F/cfpb-ep-partners
 18F staffing repo issue:
 https://github.com/18F/staffing-and-resources/issues/123
 
+Estimate engagement end date:  8/26/16
+
+Recommendation doc: https://docs.google.com/document/d/1pCp4J97Y7jsFQq8wa8beas9rlUF7duOFK3AmKN4z5hc/
+
+SOW (v2): https://docs.google.com/document/d/1rrG_98PUtDGBdzJD_jxsKaJjlVVrQrfuHieigm35hbM/
+
+Cost Estimate (v2): https://docs.google.com/spreadsheets/d/10ebIFSosjGWdXTV7d0aUjWc6r55u2mXTAqdfDJtIwpE/edit#gid=1188151361
+
+IAA: https://drive.google.com/drive/folders/0BwzPQaT19ZdoVDZuUDlGc0w0OU0
 
 Andrew's GSA AnyConnect conference line:
 
