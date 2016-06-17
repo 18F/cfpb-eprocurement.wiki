@@ -20,7 +20,7 @@ There's a project Google Calendar with OOO information - ask us to add you!
 Client repo (mostly for files):
 https://github.com/18F/cfpb-ep-partners
 
-18F staffing issue:
+18F staffing repo issue:
 https://github.com/18F/staffing-and-resources/issues/123
 
 
