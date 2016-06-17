@@ -1,10 +1,3 @@
-**Client information**
-
-CFPB strategic plan: 
-http://www.consumerfinance.gov/strategic-plan/
-
-**Project tools**
-
 Trello:
 https://trello.com/b/ksB8MCLo/cfpb-e-procurement-discovery-prototyping
 
