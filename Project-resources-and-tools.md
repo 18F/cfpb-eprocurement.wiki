@@ -20,6 +20,9 @@ There's a project Google Calendar with OOO information - ask us to add you!
 Client repo (mostly for files):
 https://github.com/18F/cfpb-ep-partners
 
+18F staffing issue:
+https://github.com/18F/staffing-and-resources/issues/123
+
 
 Andrew's GSA AnyConnect conference line:
 
