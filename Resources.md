@@ -32,10 +32,14 @@ Andrew's GSA AnyConnect conference line:
 https://meet.gsa.gov/cfpb-eprocurement/
 
 Dial telephone number:
+
 US (Toll): 1-719-325-2013
+
 US (Toll Free): 1-866-928-2008
 
 Enter the following details when prompted:
+
 Participant Code: 788669
+
 Moderator Code: 7886691
 
