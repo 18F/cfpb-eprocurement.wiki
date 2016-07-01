@@ -8,7 +8,7 @@ SAM - System for Award Management
 
 FARSite - A list of contract clauses
 
-PRISM - Contract writing and management system (COTS software
+PRISM - Contract writing and management system (COTS software)
 
 CPARS - Contract Performance Assessment Reporting System
 
