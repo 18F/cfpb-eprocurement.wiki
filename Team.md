@@ -30,7 +30,7 @@ Adam Biagianti, Full-stack developer
 Phoebe Espiritu, Service design lead
 (phoebe.espiritu@gsa.gov) 
 
-Cyd Harrell, Strategy
+Cyd Harrell, Strategist
 (cynthia.harrell@gsa.gov)
 
 Randy Hart, 18F Acquisitions, project advisor 
