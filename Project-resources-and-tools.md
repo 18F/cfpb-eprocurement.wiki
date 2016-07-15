@@ -22,20 +22,13 @@ https://github.com/18F/cfpb-ep-partners
 
 
 
-Andrew's GSA AnyConnect conference line:
+Andrew's GSA Adobe Connect conference line:
 
 https://meet.gsa.gov/cfpb-eprocurement/
 
-Dial telephone number:
-
-US (Toll): 1-719-325-2013
-
-US (Toll Free): 1-866-928-2008
-
-Enter the following details when prompted:
-
+Dial:
+(866) 928-2008
 Participant Code: 788669
-
 Moderator Code: 7886691
 
 
@@ -52,3 +45,6 @@ SOW (v2): https://docs.google.com/document/d/1rrG_98PUtDGBdzJD_jxsKaJjlVVrQrfuHi
 Cost Estimate (v2): https://docs.google.com/spreadsheets/d/10ebIFSosjGWdXTV7d0aUjWc6r55u2mXTAqdfDJtIwpE/edit#gid=1188151361
 
 IAA: https://drive.google.com/drive/folders/0BwzPQaT19ZdoVDZuUDlGc0w0OU0
+
+Previous acquisition prototype developed with Julia Winn/GSA:
+https://acquisition-planning-beta.herokuapp.com/  
