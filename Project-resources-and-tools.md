@@ -21,7 +21,6 @@ Client repo (mostly for files):
 https://github.com/18F/cfpb-ep-partners
 
 
-
 Andrew's GSA Adobe Connect conference line:
 
 https://meet.gsa.gov/cfpb-eprocurement/
@@ -30,8 +29,6 @@ Dial:
 (866) 928-2008
 Participant Code: 788669
 Moderator Code: 7886691
-
-
 
 18F staffing repo issue:
 https://github.com/18F/staffing-and-resources/issues/123
